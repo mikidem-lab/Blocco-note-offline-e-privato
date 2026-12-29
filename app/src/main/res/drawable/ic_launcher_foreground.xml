@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Foglio -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,22 h34 l10,10 v54 h-44 z" />
+    <!-- Angolo piegato -->
+    <path
+        android:fillColor="#E8DFC8"
+        android:pathData="M68,22 v10 h10 z" />
+    <!-- Righe di testo -->
+    <path
+        android:fillColor="#2E7D5B"
+        android:pathData="M42,44 h28 v5 h-28 z" />
+    <path
+        android:fillColor="#9DB8AB"
+        android:pathData="M42,56 h28 v5 h-28 z" />
+    <path
+        android:fillColor="#9DB8AB"
+        android:pathData="M42,68 h18 v5 h-18 z" />
+</vector>

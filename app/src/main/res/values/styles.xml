@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FAF7F0</item>
+        <item name="android:statusBarColor">#FAF7F0</item>
+        <item name="android:navigationBarColor">#FAF7F0</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <!-- Dialoghi: sfondo e testo sempre coerenti col tema scelto nell'app,
+         anche se il tema di sistema è diverso. -->
+    <style name="DialogThemeLight" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">#FFFFFF</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:textColorPrimary">#23201A</item>
+        <item name="android:textColorSecondary">#7A7466</item>
+        <item name="android:colorAccent">#2E7D5B</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <style name="DialogThemeDark" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">#222724</item>
+        <item name="android:colorBackground">#222724</item>
+        <item name="android:textColorPrimary">#F0EFE9</item>
+        <item name="android:textColorSecondary">#A7AEA8</item>
+        <item name="android:colorAccent">#7FC8A4</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
